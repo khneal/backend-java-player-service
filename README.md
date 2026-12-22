@@ -4,21 +4,21 @@ Player Service is a backend application that serves baseball player data. In add
 
 ## Dependencies
 
-- [Java 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
+- Java 25 (LTS): any OpenJDK 25 distribution, e.g. from the [Adoptium Marketplace](https://adoptium.net/marketplace/) or [AWS Corretto 25 via brew](https://formulae.brew.sh/cask/corretto@25)
 - [maven.apache.org](https://maven.apache.org/install.html)
-- Spring Boot 3.3.4 (with Spring Web MVC, Spring Data JPA)
+- Spring Boot 3.5.16 (with Spring Web MVC, Spring Data JPA)
 - [H2 Database](https://www.h2database.com/html/main.html)
 - [Docker](https://www.docker.com/) or [Podman](https://podman.io/)
 
 ## 🛠️ Setup Instructions
 
 1. Verify system dependencies
-   1. Java 17
-      - Verify installation: `java -version`
+   1. Java 25
+      - Verify installation: `java -version` (should report version 25)
    2. Maven
       - Download and install from [maven.apache.org](https://maven.apache.org/install.html)
       - Verify installation, run: `mvn --version`
-      - Verify java version linked to maven is Java 17 `Java version: 17.x.x`
+      - Verify java version linked to maven is Java 25 `Java version: 25.x.x`
    3. Container Manager
       - Download and install from [docker.com](https://www.docker.com/)(recommended) or [podman](https://podman.io/) (alternative)
       - Verify installation, run: `docker --version` for docker
