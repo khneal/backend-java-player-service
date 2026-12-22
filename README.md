@@ -6,7 +6,7 @@ Player Service is a backend application that serves baseball player data. In add
 
 - Java 25 (LTS): any OpenJDK 25 distribution, e.g. from the [Adoptium Marketplace](https://adoptium.net/marketplace/) or [AWS Corretto 25 via brew](https://formulae.brew.sh/cask/corretto@25)
 - [maven.apache.org](https://maven.apache.org/install.html)
-- Spring Boot 3.5.16 (with Spring Web MVC, Spring Data JPA)
+- Spring Boot 4.2.1 (with Spring Web MVC, Spring Data JPA)
 - [H2 Database](https://www.h2database.com/html/main.html)
 - [Docker](https://www.docker.com/) or [Podman](https://podman.io/)
 
